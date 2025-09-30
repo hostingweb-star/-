@@ -1,4 +1,3 @@
-<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8" />
@@ -117,7 +116,7 @@
       </div>
 
       <footer>
-      © 2025 Blog Basis Data | <a href="https://www.ubpkarawang.ac.id" target="_blank">UBP Karawang</a></p>
+      © 2025 Blog Basis Data | <a href="https://www.ubpkarawang.ac.id" target="_blank">UBP Karawang</a>
       </footer>
     </main>
   </div>
